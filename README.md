@@ -50,6 +50,8 @@ A latência foi aferida em GPU com precisão mista (`FP16`), `batch_size = 1`, a
 | **YOLO26s-seg** | **11,43** | 21,63 | 46,2 | 0,4702 | 0,6396 | 0,7164 | 0,5777 |
 | **Mask R-CNN (ResNet-50)** | 45,88 | 28,07 | 35,6 | 0,2718 | 0,4275 | 0,6923 | 0,3092 |
 
+Os modelos resultantes podem ser encontrados no [Link](https://drive.google.com/drive/folders/1LqG9roCBACgzOKovxMGN4-avjJ39fPp4?usp=sharing)
+
 ### Principais Conclusões
 - **U-Net** apresentou a melhor qualidade geométrica (**IoU 0,6873**, **Dice 0,8147**) e o maior **Recall (77,55%)**, preservando cabos de poucos pixels graças às suas *skip connections* densas de alta resolução.
 - **DeepLabV3+** alcançou a menor latência (**7,57 ms / 132,0 FPS**), sendo a opção mais leve em tempo de execução para hardware embarcado restrito.
