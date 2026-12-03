@@ -1,0 +1,7 @@
+*.pth
+*.pt
+*.safetensors
+*.cache
+yolo/segment/**/weights/
+yolo/segment/**/train_batch*.jpg
+yolo/segment/**/val_batch*.jpg

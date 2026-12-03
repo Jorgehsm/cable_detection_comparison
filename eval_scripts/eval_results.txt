@@ -1,0 +1,64 @@
+SEGFORMER
+
+Params: 13.68M | Latency: 13.62 ms (73.4 FPS)
+IoU: 0.6416 | Dice: 0.7817 | Precision: 0.8042 | Recall: 0.7604
+
+Matriz de Confusão (Contagem de Pixels):
+[[201997748    821856]
+ [  1063249   3374747]]
+
+Matriz de Confusão Normalizada (% por classe real):
+[[99.59  0.41]
+ [23.96 76.04]]
+
+YOLO
+
+Params: 11.43M | Latency: 21.63 ms (46.2 FPS)
+IoU: 0.4702 | Dice: 0.6396 | Precision: 0.7164 | Recall: 0.5777
+
+Matriz de Confusão (Contagem de Pixels):
+[[201804795   1014809]
+ [  1874091   2563905]]
+
+Matriz de Confusão Normalizada (% por classe real):
+[[       99.5         0.5]
+ [      42.23       57.77]]
+
+MASK-R
+
+Params: 45.88M | Latency: 28.07 ms (35.6 FPS)
+IoU: 0.2718 | Dice: 0.4275 | Precision: 0.6923 | Recall: 0.3092
+
+Matriz de Confusão (Contagem de Pixels):
+[[202209606    609998]
+ [  3065726   1372270]]
+
+Matriz de Confusão Normalizada (% por classe real):
+[[99.7   0.3 ]
+ [69.08 30.92]]
+
+U-NET
+
+Params: 24.44M | Latency: 9.43 ms (106.1 FPS)
+IoU: 0.6873 | Dice: 0.8147 | Precision: 0.8580 | Recall: 0.7755
+
+Matriz de Confusão (Contagem de Pixels):
+[[202250087    569517]
+ [   996262   3441734]]
+
+Matriz de Confusão Normalizada (% por classe real):
+[[99.72  0.28]
+ [22.45 77.55]]
+
+DEEPLABV3+
+
+Params: 22.44M | Latency: 7.57 ms (132.0 FPS)
+IoU: 0.6401 | Dice: 0.7806 | Precision: 0.8092 | Recall: 0.7540
+
+Matriz de Confusão (Contagem de Pixels):
+[[202030491    789113]
+ [  1091950   3346046]]
+
+Matriz de Confusão Normalizada (% por classe real):
+[[99.61  0.39]
+ [24.6  75.4 ]]

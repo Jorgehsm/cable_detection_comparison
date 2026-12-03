@@ -1,0 +1,105 @@
+(venv) PS C:\Users\Jorge H\RNA\prepared_dataset\training_scripts> python .\train_unet_deeplab.py
+[deeplabv3plus] Epoch 001 | Loss: 0.6230 |  Val IoU: 0.3352
+New best: Epoch 001 | Loss: 0.6230 |  Val IoU: 0.3352
+[deeplabv3plus] Epoch 002 | Loss: 0.4238 |  Val IoU: 0.3953
+New best: Epoch 002 | Loss: 0.4238 |  Val IoU: 0.3953
+[deeplabv3plus] Epoch 003 | Loss: 0.3074 |  Val IoU: 0.4727
+New best: Epoch 003 | Loss: 0.3074 |  Val IoU: 0.4727
+[deeplabv3plus] Epoch 004 | Loss: 0.2335 |  Val IoU: 0.4679
+[deeplabv3plus] Epoch 005 | Loss: 0.1961 |  Val IoU: 0.5046
+New best: Epoch 005 | Loss: 0.1961 |  Val IoU: 0.5046
+[deeplabv3plus] Epoch 006 | Loss: 0.1747 |  Val IoU: 0.5411
+New best: Epoch 006 | Loss: 0.1747 |  Val IoU: 0.5411
+[deeplabv3plus] Epoch 007 | Loss: 0.1621 |  Val IoU: 0.5303
+[deeplabv3plus] Epoch 008 | Loss: 0.1531 |  Val IoU: 0.5308
+[deeplabv3plus] Epoch 009 | Loss: 0.1454 |  Val IoU: 0.5621
+New best: Epoch 009 | Loss: 0.1454 |  Val IoU: 0.5621
+[deeplabv3plus] Epoch 010 | Loss: 0.1397 |  Val IoU: 0.5751
+New best: Epoch 010 | Loss: 0.1397 |  Val IoU: 0.5751
+[deeplabv3plus] Epoch 011 | Loss: 0.1379 |  Val IoU: 0.5895
+New best: Epoch 011 | Loss: 0.1379 |  Val IoU: 0.5895
+[deeplabv3plus] Epoch 012 | Loss: 0.1296 |  Val IoU: 0.5947
+New best: Epoch 012 | Loss: 0.1296 |  Val IoU: 0.5947
+[deeplabv3plus] Epoch 013 | Loss: 0.1259 |  Val IoU: 0.6011
+New best: Epoch 013 | Loss: 0.1259 |  Val IoU: 0.6011
+[deeplabv3plus] Epoch 014 | Loss: 0.1226 |  Val IoU: 0.6004
+[deeplabv3plus] Epoch 015 | Loss: 0.1192 |  Val IoU: 0.6084
+New best: Epoch 015 | Loss: 0.1192 |  Val IoU: 0.6084
+[deeplabv3plus] Epoch 016 | Loss: 0.1194 |  Val IoU: 0.6159
+New best: Epoch 016 | Loss: 0.1194 |  Val IoU: 0.6159
+[deeplabv3plus] Epoch 017 | Loss: 0.1135 |  Val IoU: 0.6199
+New best: Epoch 017 | Loss: 0.1135 |  Val IoU: 0.6199
+[deeplabv3plus] Epoch 018 | Loss: 0.1127 |  Val IoU: 0.5772
+[deeplabv3plus] Epoch 019 | Loss: 0.1155 |  Val IoU: 0.6028
+[deeplabv3plus] Epoch 020 | Loss: 0.1101 |  Val IoU: 0.6181
+[deeplabv3plus] Epoch 021 | Loss: 0.1065 |  Val IoU: 0.6212
+New best: Epoch 021 | Loss: 0.1065 |  Val IoU: 0.6212
+[deeplabv3plus] Epoch 022 | Loss: 0.1046 |  Val IoU: 0.6094
+[deeplabv3plus] Epoch 023 | Loss: 0.1027 |  Val IoU: 0.6438
+New best: Epoch 023 | Loss: 0.1027 |  Val IoU: 0.6438
+[deeplabv3plus] Epoch 024 | Loss: 0.0993 |  Val IoU: 0.6345
+[deeplabv3plus] Epoch 025 | Loss: 0.0964 |  Val IoU: 0.6438
+New best: Epoch 025 | Loss: 0.0964 |  Val IoU: 0.6438
+[deeplabv3plus] Epoch 026 | Loss: 0.1011 |  Val IoU: 0.6341
+[deeplabv3plus] Epoch 027 | Loss: 0.0987 |  Val IoU: 0.6073
+[deeplabv3plus] Epoch 028 | Loss: 0.1004 |  Val IoU: 0.6111
+[deeplabv3plus] Epoch 029 | Loss: 0.0966 |  Val IoU: 0.6488
+New best: Epoch 029 | Loss: 0.0966 |  Val IoU: 0.6488
+[deeplabv3plus] Epoch 030 | Loss: 0.0923 |  Val IoU: 0.6439
+[deeplabv3plus] Epoch 031 | Loss: 0.0921 |  Val IoU: 0.6493
+New best: Epoch 031 | Loss: 0.0921 |  Val IoU: 0.6493
+[deeplabv3plus] Epoch 032 | Loss: 0.0911 |  Val IoU: 0.6385
+[deeplabv3plus] Epoch 033 | Loss: 0.0892 |  Val IoU: 0.6501
+New best: Epoch 033 | Loss: 0.0892 |  Val IoU: 0.6501
+[deeplabv3plus] Epoch 034 | Loss: 0.0885 |  Val IoU: 0.6473
+[deeplabv3plus] Epoch 035 | Loss: 0.0876 |  Val IoU: 0.6535
+New best: Epoch 035 | Loss: 0.0876 |  Val IoU: 0.6535
+[deeplabv3plus] Epoch 036 | Loss: 0.0854 |  Val IoU: 0.6500
+[deeplabv3plus] Epoch 037 | Loss: 0.0853 |  Val IoU: 0.6554
+New best: Epoch 037 | Loss: 0.0853 |  Val IoU: 0.6554
+[deeplabv3plus] Epoch 038 | Loss: 0.0846 |  Val IoU: 0.6496
+[deeplabv3plus] Epoch 039 | Loss: 0.0821 |  Val IoU: 0.6587
+New best: Epoch 039 | Loss: 0.0821 |  Val IoU: 0.6587
+[deeplabv3plus] Epoch 040 | Loss: 0.0830 |  Val IoU: 0.6541
+[deeplabv3plus] Epoch 041 | Loss: 0.0816 |  Val IoU: 0.6500
+[deeplabv3plus] Epoch 042 | Loss: 0.0810 |  Val IoU: 0.6539
+[deeplabv3plus] Epoch 043 | Loss: 0.0794 |  Val IoU: 0.6472
+[deeplabv3plus] Epoch 044 | Loss: 0.0796 |  Val IoU: 0.6513
+[deeplabv3plus] Epoch 045 | Loss: 0.0793 |  Val IoU: 0.6522
+[deeplabv3plus] Epoch 046 | Loss: 0.0804 |  Val IoU: 0.6471
+[deeplabv3plus] Epoch 047 | Loss: 0.0874 |  Val IoU: 0.6074
+[deeplabv3plus] Epoch 048 | Loss: 0.0900 |  Val IoU: 0.6456
+[deeplabv3plus] Epoch 049 | Loss: 0.0839 |  Val IoU: 0.6486
+[deeplabv3plus] Epoch 050 | Loss: 0.0802 |  Val IoU: 0.6403
+[deeplabv3plus] Epoch 051 | Loss: 0.0795 |  Val IoU: 0.6370
+[deeplabv3plus] Epoch 052 | Loss: 0.0783 |  Val IoU: 0.6561
+[deeplabv3plus] Epoch 053 | Loss: 0.0765 |  Val IoU: 0.6526
+[deeplabv3plus] Epoch 054 | Loss: 0.0743 |  Val IoU: 0.6421
+[deeplabv3plus] Epoch 055 | Loss: 0.0740 |  Val IoU: 0.6588
+New best: Epoch 055 | Loss: 0.0740 |  Val IoU: 0.6588
+[deeplabv3plus] Epoch 056 | Loss: 0.0729 |  Val IoU: 0.6541
+[deeplabv3plus] Epoch 057 | Loss: 0.0720 |  Val IoU: 0.6534
+[deeplabv3plus] Epoch 058 | Loss: 0.0720 |  Val IoU: 0.6554
+[deeplabv3plus] Epoch 059 | Loss: 0.0719 |  Val IoU: 0.6537
+[deeplabv3plus] Epoch 060 | Loss: 0.0703 |  Val IoU: 0.6612
+New best: Epoch 060 | Loss: 0.0703 |  Val IoU: 0.6612
+[deeplabv3plus] Epoch 061 | Loss: 0.0682 |  Val IoU: 0.6555
+[deeplabv3plus] Epoch 062 | Loss: 0.0685 |  Val IoU: 0.6524
+[deeplabv3plus] Epoch 063 | Loss: 0.0693 |  Val IoU: 0.6534
+[deeplabv3plus] Epoch 064 | Loss: 0.0685 |  Val IoU: 0.6522
+[deeplabv3plus] Epoch 065 | Loss: 0.0677 |  Val IoU: 0.6521
+[deeplabv3plus] Epoch 066 | Loss: 0.0689 |  Val IoU: 0.6444
+[deeplabv3plus] Epoch 067 | Loss: 0.0682 |  Val IoU: 0.6517
+[deeplabv3plus] Epoch 068 | Loss: 0.0669 |  Val IoU: 0.6432
+[deeplabv3plus] Epoch 069 | Loss: 0.0662 |  Val IoU: 0.6440
+[deeplabv3plus] Epoch 070 | Loss: 0.0667 |  Val IoU: 0.6574
+[deeplabv3plus] Epoch 071 | Loss: 0.0666 |  Val IoU: 0.6535
+[deeplabv3plus] Epoch 072 | Loss: 0.0730 |  Val IoU: 0.6261
+[deeplabv3plus] Epoch 073 | Loss: 0.0711 |  Val IoU: 0.6480
+[deeplabv3plus] Epoch 074 | Loss: 0.0679 |  Val IoU: 0.6455
+[deeplabv3plus] Epoch 075 | Loss: 0.0678 |  Val IoU: 0.6580
+[deeplabv3plus] Epoch 076 | Loss: 0.0647 |  Val IoU: 0.6599
+[deeplabv3plus] Epoch 077 | Loss: 0.0652 |  Val IoU: 0.6605
+[deeplabv3plus] Epoch 078 | Loss: 0.0632 |  Val IoU: 0.6568
+[deeplabv3plus] Epoch 079 | Loss: 0.0654 |  Val IoU: 0.6576
+[deeplabv3plus] Epoch 080 | Loss: 0.0641 |  Val IoU: 0.6445

@@ -1,0 +1,81 @@
+(venv) PS C:\Users\Jorge H\RNA\prepared_dataset\training_scripts> python .\train_segformer.py
+[transformers] You passed `num_labels=1` which is incompatible to the `id2label` map of length `150`.
+Loading weights: 100%|████████████████████████████████████████████████████████████| 208/208 [00:00<00:00, 37917.91it/s]
+[transformers] SegformerForSemanticSegmentation LOAD REPORT from: nvidia/segformer-b1-finetuned-ade-512-512
+Key                           | Status   |
+------------------------------+----------+-----------------------------------------------------------------------------------------------------
+decode_head.classifier.bias   | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([150]) vs model:torch.Size([1])
+decode_head.classifier.weight | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([150, 256, 1, 1]) vs model:torch.Size([1, 256, 1, 1])
+
+Notes:
+- MISMATCH:     ckpt weights were loaded, but they did not match the original empty weight shapes.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[SegFormer] Epoch 001 | Loss: 0.7118 | Val IoU: 0.2341
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 26.15it/s]
+[SegFormer] Epoch 002 | Loss: 0.5674 | Val IoU: 0.3288
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 24.89it/s]
+[SegFormer] Epoch 003 | Loss: 0.4788 | Val IoU: 0.3542
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 21.50it/s]
+[SegFormer] Epoch 004 | Loss: 0.4075 | Val IoU: 0.5034
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 21.31it/s]
+[SegFormer] Epoch 005 | Loss: 0.3437 | Val IoU: 0.4916
+[SegFormer] Epoch 006 | Loss: 0.2867 | Val IoU: 0.5558
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 23.21it/s]
+[SegFormer] Epoch 007 | Loss: 0.2388 | Val IoU: 0.5798
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 24.04it/s]
+[SegFormer] Epoch 008 | Loss: 0.2079 | Val IoU: 0.5790
+[SegFormer] Epoch 009 | Loss: 0.1853 | Val IoU: 0.6104
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 21.67it/s]
+[SegFormer] Epoch 010 | Loss: 0.1705 | Val IoU: 0.6132
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 25.94it/s]
+[SegFormer] Epoch 011 | Loss: 0.1577 | Val IoU: 0.6308
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 25.92it/s]
+[SegFormer] Epoch 012 | Loss: 0.1484 | Val IoU: 0.6226
+[SegFormer] Epoch 013 | Loss: 0.1425 | Val IoU: 0.6291
+[SegFormer] Epoch 014 | Loss: 0.1381 | Val IoU: 0.6331
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 24.53it/s]
+[SegFormer] Epoch 015 | Loss: 0.1297 | Val IoU: 0.6434
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 22.34it/s]
+[SegFormer] Epoch 016 | Loss: 0.1265 | Val IoU: 0.6434
+[SegFormer] Epoch 017 | Loss: 0.1270 | Val IoU: 0.6315
+[SegFormer] Epoch 018 | Loss: 0.1229 | Val IoU: 0.6412
+[SegFormer] Epoch 019 | Loss: 0.1188 | Val IoU: 0.6404
+[SegFormer] Epoch 020 | Loss: 0.1179 | Val IoU: 0.6465
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 26.40it/s]
+[SegFormer] Epoch 021 | Loss: 0.1174 | Val IoU: 0.6443
+[SegFormer] Epoch 022 | Loss: 0.1139 | Val IoU: 0.6534
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 22.24it/s]
+[SegFormer] Epoch 023 | Loss: 0.1119 | Val IoU: 0.6492
+[SegFormer] Epoch 024 | Loss: 0.1091 | Val IoU: 0.6496
+[SegFormer] Epoch 025 | Loss: 0.1090 | Val IoU: 0.6502
+[SegFormer] Epoch 026 | Loss: 0.1092 | Val IoU: 0.6516
+[SegFormer] Epoch 027 | Loss: 0.1068 | Val IoU: 0.6551
+Writing model shards: 100%|██████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 20.96it/s]
+[SegFormer] Epoch 028 | Loss: 0.1054 | Val IoU: 0.6455
+[SegFormer] Epoch 029 | Loss: 0.1034 | Val IoU: 0.6475
+[SegFormer] Epoch 030 | Loss: 0.1034 | Val IoU: 0.6549
+[SegFormer] Epoch 031 | Loss: 0.1025 | Val IoU: 0.6573
+Writing model shards: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 24.22it/s]
+[SegFormer] Epoch 032 | Loss: 0.1005 | Val IoU: 0.6595
+Writing model shards: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 24.32it/s]
+[SegFormer] Epoch 033 | Loss: 0.1010 | Val IoU: 0.6482
+[SegFormer] Epoch 034 | Loss: 0.1023 | Val IoU: 0.6567
+[SegFormer] Epoch 035 | Loss: 0.0997 | Val IoU: 0.6608
+Writing model shards: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 20.66it/s]
+[SegFormer] Epoch 036 | Loss: 0.0975 | Val IoU: 0.6540
+[SegFormer] Epoch 037 | Loss: 0.0968 | Val IoU: 0.6660
+Writing model shards: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 23.81it/s]
+[SegFormer] Epoch 038 | Loss: 0.0960 | Val IoU: 0.6552
+[SegFormer] Epoch 039 | Loss: 0.0950 | Val IoU: 0.6508
+[SegFormer] Epoch 040 | Loss: 0.0938 | Val IoU: 0.6656
+[SegFormer] Epoch 041 | Loss: 0.0938 | Val IoU: 0.6641
+[SegFormer] Epoch 042 | Loss: 0.0927 | Val IoU: 0.6621
+[SegFormer] Epoch 043 | Loss: 0.0921 | Val IoU: 0.6649
+[SegFormer] Epoch 044 | Loss: 0.0904 | Val IoU: 0.6630
+[SegFormer] Epoch 045 | Loss: 0.0911 | Val IoU: 0.6661
+Writing model shards: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 23.28it/s]
+[SegFormer] Epoch 046 | Loss: 0.0891 | Val IoU: 0.6618
+[SegFormer] Epoch 047 | Loss: 0.0906 | Val IoU: 0.6649
+[SegFormer] Epoch 048 | Loss: 0.0893 | Val IoU: 0.6635
+[SegFormer] Epoch 049 | Loss: 0.0890 | Val IoU: 0.6576
+[SegFormer] Epoch 050 | Loss: 0.0876 | Val IoU: 0.6611

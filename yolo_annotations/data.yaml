@@ -1,0 +1,7 @@
+path: C:/Users/Jorge H/RNA/prepared_dataset/yolo_annotations
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: cable
