@@ -11,7 +11,7 @@ import seaborn as sns
 
 if __name__ == "__main__":
   device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-  base = Path(r"C:\Users\Jorge H\RNA\prepared_dataset")
+  base = Path(".")
 
   test_ds = PowerlineSemanticDataset(
       base / "sized_data", base / "semantic_masks/test", is_train=False

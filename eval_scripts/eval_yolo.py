@@ -11,10 +11,10 @@ from ultralytics import YOLO
 
 if __name__ == "__main__":
   device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-  base = Path(r"C:\Users\Jorge H\RNA\prepared_dataset")
+  base = Path(".")
 
   # Ajuste o caminho para o best.pt gerado pelo treino do YOLO26-seg
-  weights_path = base / "results" / "yolo" / "segment" / "runs_powerline" / "yolo26_seg-4" / "weights" / "best.pt"
+  weights_path = base / "results" / "yolo" / "segment" / "runs_powerline" / "yolo26_seg" / "weights" / "best.pt"
   images_dir = base / "sized_data"
   masks_dir = base / "semantic_masks" / "test"
 

@@ -66,7 +66,6 @@ def compute_image_iou(pred_mask: np.ndarray, gt_mask: np.ndarray) -> float:
 
 if __name__ == "__main__":
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    #base = Path(r"C:\Users\Jorge H\RNA\prepared_dataset")
     base = Path(__file__).resolve().parent.parent
     results_dir = base / "results"
     images_dir = base / "sized_data"

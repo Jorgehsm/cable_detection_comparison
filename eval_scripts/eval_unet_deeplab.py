@@ -103,7 +103,7 @@ def evaluate_model(model_name, model, weights_path, test_loader, device, output_
 
 if __name__ == "__main__":
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    base = Path(r"C:\Users\Jorge H\RNA\prepared_dataset")
+    base = Path(".")
     results_dir = base / "results"
 
     test_ds = PowerlineSemanticDataset(

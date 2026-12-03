@@ -30,7 +30,7 @@ def build_maskrcnn(num_classes=2):
 
 if __name__ == "__main__":
   device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-  base = Path(r"C:\Users\Jorge H\RNA\prepared_dataset")
+  base = Path(".")
 
   # Ajuste o caminho para o .pth salvo no treino do Mask R-CNN
   weights_path = base / "results" / "maskrcnn" / "maskrcnn_cable.pth"
